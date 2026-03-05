@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script src="https://www.gstatic.com/ces-console/fast/ces-messenger/ces-messenger.js"></script>
+    <title>My Agent</title>
+  </head>
+  <body>
+    <!-- <ces-messenger
+      deployment-id="projects/us-con-gcp-sbx-0000500-032725/locations/us/apps/88923c7a-575c-4c48-bd10-df2567e99021/deployments/ec90c7a3-cc1d-48da-ab65-ab5ab5c7dd05"
+      chat-title="My Awesome Agent"
+      initial-message="Hello"
+      auto-open-chat="true"
+      audio-input-mode="DEFAULT_OFF"
+      token-broker-url="https://ces-session-management-api-3of56fsi.uk.gateway.dev/ces-token-broker"
+    ></ces-messenger> -->
+    <ces-messenger
+      deployment-id="projects/us-con-gcp-sbx-0000500-032725/locations/us/apps/88923c7a-575c-4c48-bd10-df2567e99021/deployments/ec90c7a3-cc1d-48da-ab65-ab5ab5c7dd05"
+      chat-title="MediPlus Agent"
+      initial-message="hi!"
+      custom-css="
+                * {
+                  --brand-color: #007bff;
+                  --text-color: #ffffff;
+                }
+                main.light ul li {
+                  text-align: left !important;
+                }
+              "
+      modality="CHAT"
+      token-broker-url="https://ces-session-management-api-3of56fsi.uk.gateway.dev/ces-token-broker"
+      auto-open-chat="false"
+      bidi-theme-id="light"
+      audio-input-mode="NONE"
+      audio-output-mode="DISABLED"
+      bidi-style-id="chat"
+      bidi-size="small"
+    >
+    </ces-messenger>
+  </body>
+  <script>
+    window.addEventListener("ces-messenger-connected", () => {
+      const cesm = document.querySelector("ces-messenger");
+    });
+  </script>
+</html>
